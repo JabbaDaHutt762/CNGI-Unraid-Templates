@@ -1,3 +1,8 @@
+## 2026-12-04 — Standalone Time retired
+- CNGI Core is the only current Time/HR/clock runtime. Remove obsolete Core template flags and separate Time DSN. Preserve worker enablement choice and existing calendar encryption key.
+- Archived standalone Time deployment XML outside the active templates directory; do not install it. Existing containers, data, image history and the former source repository are not changed.
+- Earlier entries below describe historical migration stages and are not current deployment instructions.
+
 ## 2026-10-18 — Staged Core + Time Docker consolidation (draft PR #1)
 - Companion to Core draft PR #36 (feature/consolidate-time-into-core-20261018): owner wants Time employee/HR, clock, payroll and billing integrated in Core, retaining the SAME PostgreSQL cngi_core tables/rows. Time Docker stays running until owner validates.
 - Core template now stages opt-in CNGI_EMBEDDED_TIME_ENABLED (default false), optional TIME_DATABASE_URL for existing Time least-privilege DB credentials, CALENDAR_SECRET_KEY carrying forward Time's encryption secret, employee Authentik API token/issuer, Google OAuth callback override, and Core time-worker toggle (default false).
