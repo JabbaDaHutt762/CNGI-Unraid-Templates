@@ -7,9 +7,10 @@ Public Unraid deployment catalog for the Clemons NextGen Integrations applicatio
 | Application | Docker image | Default WebUI port | Status |
 |---|---|---:|---|
 | CNGI Core | `ghcr.io/clemonsnextgen/jarvis-cngi-core:latest` | 8189 | Ready |
-| CNGI Time & Access | `ghcr.io/jabbadahutt762/jarvis-cngi-time-access:latest` | 8188 | Ready |
 | CNGI WebPortal | `ghcr.io/clemonsnextgen/cngi-webportal:latest` | 8190 | Ready |
 | CNGI Trades | `ghcr.io/jabbadahutt762/cngi-trades:latest` | 8191 | Paper-only foundation |
+
+Time & Access is retired; all Time/HR functions run in Core. The original standalone XML is preserved under `archive/` for historical recovery only, not for new installations.
 
 This repository contains **deployment metadata only**. It contains no application source code and no secrets.
 
